@@ -83,3 +83,24 @@ important plugins:
 - ViewIcons
 - VolumeBooster
 - YoutubeAdblock
+
+## what is packages.txt?
+
+> [!CAUTION]
+> in my testing, it hasn't caused any problems, but beware as this will reinstall EVERY package that matches any package in the list, even system integral packages such as pacman.
+
+a list of every package i have installed on arch linux, to ease reinstalling.
+
+to use, run the following command (assuming same working directory as the file):
+
+```
+sudo pacman -Syu $(cat packages.txt)
+```
+
+if you want to update the list with your current installation, run:
+
+```
+pacman -Qq > packages.txt
+```
+
+and the file should work with pacman when concatenated
