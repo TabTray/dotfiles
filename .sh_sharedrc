@@ -10,8 +10,7 @@ export HISTSIZE=2500
 alias ls='ls -a --color=auto'
 alias grep='grep --color=auto'
 alias {btw,fetch}='fastfetch'
-alias backup='sudo mount --onlyonce /dev/sda1 /mnt/External\ Backup; sudo restic -r /mnt/External\ Backup/restic backup ~'
-alias snapshots='sudo mount --onlyonce /dev/sda1 /mnt/External\ Backup; sudo restic -r /mnt/External\ Backup/restic snapshots'
+alias restic='sudo mount --onlyonce /dev/sda1 /mnt/External\ Backup; sudo restic -r /mnt/External\ Backup/restic'
 
 alias mkqvd='qemu-img create -f qcow2'
 
