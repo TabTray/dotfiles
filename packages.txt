@@ -39,7 +39,6 @@ baloo
 base
 bash
 binutils
-bitwarden
 blas
 blender
 blosc
@@ -55,12 +54,10 @@ breeze
 breeze-cursors
 breeze-gtk
 breeze-icons
-breeze-plymouth
 brotli
 btop
 bubblewrap
 bzip2
-c-ares
 ca-certificates
 ca-certificates-mozilla
 ca-certificates-utils
@@ -122,7 +119,6 @@ editorconfig-core-c
 edk2-ovmf
 efibootmgr
 efivar
-electron39
 ell
 embree
 enchant
@@ -679,7 +675,6 @@ libnma
 libnma-common
 libnotify
 libnsl
-libnss_nis
 libntfs-3g
 libnumbertext
 libnvme
@@ -867,7 +862,6 @@ lsb-release
 lsof
 lua
 lua51
-lua54
 luajit
 lv2
 lvm2
@@ -1011,7 +1005,6 @@ plasma-workspace
 plasma5support
 playerctl
 plymouth
-plymouth-kcm
 polkit
 polkit-kde-agent
 polkit-qt6
@@ -1077,7 +1070,6 @@ python-platformdirs
 python-prettytable
 python-pyaml
 python-pycups
-python-pyelftools
 python-pyserial
 python-requests
 python-setuptools
