@@ -11,6 +11,7 @@ alias ls='ls -a --color=auto'
 alias grep='grep --color=auto'
 alias {btw,fetch}='fastfetch'
 alias restic='sudo mount --onlyonce /dev/sda1 /mnt/External\ Backup; sudo restic -r /mnt/External\ Backup/restic'
+alias http='python -m http.server'
 
 alias mkqvd='qemu-img create -f qcow2'
 
